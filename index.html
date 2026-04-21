@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Golden House Fish SARL | Packs Pisciculture Silure Cameroun – Alevins, Bassins, Formation</title>
+<meta name="description" content="Golden House Fish SARL – Leader de la pisciculture de silure au Cameroun. Packs clés en main pour lancer votre ferme piscicole : alevins, bassins, formation, accompagnement. Yaoundé, Douala et tout le Cameroun."/>
+<meta name="keywords" content="pisciculture Cameroun, élevage silure, ferme piscicole Yaoundé, ferme piscicole Douala, alevins silure, kits piscicoles, bassins hors-sol, poisson grillé Cameroun, Grill Chill, Golden House Fish, aquaculture Cameroun"/>
+<meta property="og:title" content="Golden House Fish SARL | Packs Pisciculture Silure Cameroun"/>
+<meta property="og:description" content="Lancez votre ferme piscicole avec nos packs clés en main. Suivi, formation et accompagnement gratuits jusqu'à la commercialisation."/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1200"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Golden House Fish SARL",
+  "description": "Entreprise camerounaise spécialisée dans la pisciculture de silure",
+  "telephone": "+237659229674",
+  "address": {"@type":"PostalAddress","addressCountry":"CM","addressLocality":"Yaoundé"},
+  "url": "https://goldenhousefish.cm",
+  "sameAs": ["https://www.instagram.com/goldenhousefishhouse","https://www.facebook.com/goldenhousefishhouse"]
+}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --gold:#D4A017;
+  --gold-light:#F0C040;
+  --deep:#0A1628;
+  --blue:#0D3B6E;
+  --teal:#0E7490;
+  --cyan:#06B6D4;
+  --aqua:#22D3EE;
+  --mint:#5EEAD4;
+  --text:#E8F4F8;
+  --text-muted:#94A3B8;
+  --surface:rgba(255,255,255,0.05);
+  --surface2:rgba(255,255,255,0.08);
+  --border:rgba(255,255,255,0.12);
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--deep);color:var(--text);overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',serif}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;background:rgba(10,22,40,0.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);transition:all .3s}
+.nav-logo{display:flex;align-items:center;gap:.75rem}
+.logo-icon{width:44px;height:44px;background:linear-gradient(135deg,var(--gold),var(--gold-light));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.4rem}
+.logo-text{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:#fff;line-height:1.1}
+.logo-sub{font-family:'DM Sans',sans-serif;font-size:.65rem;color:var(--gold);font-weight:500;letter-spacing:2px;text-transform:uppercase}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:var(--text-muted);text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:1rem}
+.lang-btn{background:var(--surface);border:1px solid var(--border);color:var(--gold);padding:.4rem .9rem;border-radius:20px;cursor:pointer;font-size:.85rem;font-weight:600;font-family:'DM Sans',sans-serif;transition:all .2s}
+.lang-btn:hover{background:var(--gold);color:var(--deep)}
+.nav-cta{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--deep);padding:.5rem 1.25rem;border-radius:24px;text-decoration:none;font-weight:700;font-size:.85rem;transition:all .2s;border:none;cursor:pointer;font-family:'DM Sans',sans-serif}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(212,160,23,.4)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.hamburger span{width:24px;height:2px;background:var(--text);border-radius:2px;transition:all .3s}
+
+/* HERO */
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1600&q=80') center/cover no-repeat}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(10,22,40,.92) 0%,rgba(13,59,110,.7) 50%,rgba(14,116,144,.4) 100%)}
+.hero-particles{position:absolute;inset:0;overflow:hidden}
+.bubble{position:absolute;border-radius:50%;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.15);animation:float linear infinite}
+@keyframes float{0%{transform:translateY(100vh) scale(0)}100%{transform:translateY(-100px) scale(1);opacity:0}}
+.hero-content{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:0 2rem;padding-top:6rem}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(212,160,23,.15);border:1px solid rgba(212,160,23,.35);color:var(--gold);padding:.45rem 1rem;border-radius:20px;font-size:.8rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:1.5rem;animation:fadeInUp .8s ease both}
+.hero h1{font-size:clamp(2.4rem,5.5vw,4.2rem);font-weight:900;line-height:1.1;color:#fff;margin-bottom:1.25rem;animation:fadeInUp .8s .15s ease both}
+.hero h1 span{background:linear-gradient(90deg,var(--gold),var(--aqua));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub{font-size:clamp(1rem,2vw,1.2rem);color:var(--text-muted);max-width:600px;line-height:1.65;margin-bottom:2.5rem;animation:fadeInUp .8s .3s ease both}
+.hero-btns{display:flex;flex-wrap:wrap;gap:1rem;animation:fadeInUp .8s .45s ease both}
+.btn-primary{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--deep);padding:.85rem 2rem;border-radius:28px;text-decoration:none;font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;gap:.5rem;transition:all .25s;border:none;cursor:pointer;font-family:'DM Sans',sans-serif}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(212,160,23,.45)}
+.btn-outline{background:transparent;color:#fff;padding:.85rem 2rem;border-radius:28px;text-decoration:none;font-weight:600;font-size:.95rem;display:inline-flex;align-items:center;gap:.5rem;border:1.5px solid rgba(255,255,255,.35);transition:all .25s}
+.btn-outline:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.6)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2.5rem;margin-top:3.5rem;animation:fadeInUp .8s .6s ease both;padding-top:2.5rem;border-top:1px solid var(--border)}
+.stat{text-align:left}
+.stat-num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:900;color:var(--gold);line-height:1}
+.stat-label{font-size:.8rem;color:var(--text-muted);margin-top:.25rem;font-weight:500;letter-spacing:.5px}
+.hero-img-block{position:absolute;right:0;bottom:0;width:45%;height:80%;overflow:hidden;display:flex;align-items:center;justify-content:center}
+@media(max-width:900px){.hero-img-block{display:none}}
+
+/* TRUST BAR */
+.trust-bar{background:linear-gradient(90deg,rgba(14,116,144,.3),rgba(13,59,110,.4));border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:1.2rem 2rem;display:flex;flex-wrap:wrap;gap:2rem;justify-content:center;align-items:center}
+.trust-item{display:flex;align-items:center;gap:.6rem;color:var(--text-muted);font-size:.85rem;font-weight:500}
+.trust-icon{width:28px;height:28px;background:rgba(212,160,23,.15);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+
+/* SECTIONS */
+section{padding:5rem 2rem}
+.container{max-width:1100px;margin:0 auto}
+.section-badge{display:inline-block;background:rgba(212,160,23,.12);border:1px solid rgba(212,160,23,.3);color:var(--gold);padding:.3rem .9rem;border-radius:14px;font-size:.75rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:1rem}
+.section-title{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:900;color:#fff;margin-bottom:.75rem;line-height:1.15}
+.section-title span{color:var(--gold)}
+.section-sub{color:var(--text-muted);font-size:1rem;max-width:560px;line-height:1.65;margin-bottom:3rem}
+.text-center{text-align:center}
+.text-center .section-sub{margin-left:auto;margin-right:auto}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.about-img{border-radius:20px;overflow:hidden;position:relative}
+.about-img img{width:100%;height:420px;object-fit:cover;display:block;border-radius:20px}
+.about-img-badge{position:absolute;bottom:1.5rem;left:1.5rem;background:var(--deep);border:1px solid var(--gold);color:var(--gold);padding:.6rem 1.2rem;border-radius:12px;font-size:.85rem;font-weight:700}
+.about-features{display:flex;flex-direction:column;gap:1.25rem;margin-top:2rem}
+.about-feat{display:flex;gap:1rem;align-items:flex-start}
+.feat-icon{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,rgba(14,116,144,.3),rgba(34,211,238,.1));border:1px solid rgba(34,211,238,.2);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.feat-text h4{font-size:.95rem;font-weight:700;color:#fff;margin-bottom:.2rem}
+.feat-text p{font-size:.85rem;color:var(--text-muted);line-height:1.55}
+
+/* PACKS */
+.packs-bg{background:linear-gradient(180deg,var(--deep) 0%,rgba(13,59,110,.15) 50%,var(--deep) 100%)}
+.packs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem;margin-top:1rem}
+.pack-card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:2rem 1.75rem;position:relative;overflow:hidden;transition:all .3s;cursor:pointer}
+.pack-card:hover{transform:translateY(-6px);border-color:rgba(212,160,23,.4);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.pack-card.featured{border-color:var(--gold);background:linear-gradient(180deg,rgba(212,160,23,.08),rgba(212,160,23,.03))}
+.pack-glow{position:absolute;top:-40px;right:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(34,211,238,.12),transparent);pointer-events:none}
+.pack-badge{display:inline-flex;align-items:center;gap:.4rem;background:rgba(14,116,144,.2);border:1px solid rgba(14,116,144,.4);color:var(--aqua);padding:.3rem .75rem;border-radius:12px;font-size:.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:1.25rem}
+.pack-badge.gold{background:rgba(212,160,23,.15);border-color:rgba(212,160,23,.4);color:var(--gold)}
+.pack-name{font-family:'Playfair Display',serif;font-size:1.65rem;font-weight:900;color:#fff;margin-bottom:.5rem}
+.pack-price{font-size:2rem;font-weight:700;color:var(--gold);font-family:'DM Sans',sans-serif;margin-bottom:1.5rem}
+.pack-price span{font-size:1rem;color:var(--text-muted);font-weight:400}
+.pack-divider{height:1px;background:var(--border);margin-bottom:1.5rem}
+.pack-items{list-style:none;display:flex;flex-direction:column;gap:.85rem;margin-bottom:2rem}
+.pack-items li{display:flex;gap:.75rem;align-items:flex-start;font-size:.9rem;color:var(--text-muted);line-height:1.45}
+.pack-items li::before{content:'✦';color:var(--gold);font-size:.7rem;margin-top:.15rem;flex-shrink:0}
+.pack-btn{display:block;text-align:center;padding:.85rem;border-radius:14px;font-weight:700;font-size:.9rem;text-decoration:none;transition:all .25s;cursor:pointer;border:none;font-family:'DM Sans',sans-serif;width:100%}
+.pack-btn-primary{background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--deep)}
+.pack-btn-outline{background:transparent;border:1.5px solid var(--border);color:var(--text)}
+.pack-btn-primary:hover{box-shadow:0 8px 24px rgba(212,160,23,.4)}
+.pack-btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.bonus-banner{margin-top:2.5rem;background:linear-gradient(135deg,rgba(14,116,144,.2),rgba(34,211,238,.08));border:1px solid rgba(34,211,238,.25);border-radius:16px;padding:1.5rem 2rem;display:flex;align-items:center;gap:1.25rem}
+.bonus-icon{font-size:2rem;flex-shrink:0}
+.bonus-text h4{font-size:1rem;font-weight:700;color:var(--aqua);margin-bottom:.2rem}
+.bonus-text p{font-size:.85rem;color:var(--text-muted);line-height:1.5}
+
+/* HOW IT WORKS */
+.how-bg{background:rgba(13,59,110,.08)}
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:1rem}
+.step-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.75rem 1.5rem;text-align:center;transition:all .3s;position:relative}
+.step-card:hover{border-color:rgba(212,160,23,.35);transform:translateY(-4px)}
+.step-num{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--cyan));display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:900;color:#fff;margin:0 auto 1.25rem;position:relative}
+.step-arrow{position:absolute;top:2.2rem;right:-1.2rem;color:var(--gold);font-size:1.2rem;z-index:2;display:block}
+.step-card:last-child .step-arrow{display:none}
+.step-card h3{font-family:'DM Sans',sans-serif;font-size:1rem;font-weight:700;color:#fff;margin-bottom:.5rem}
+.step-card p{font-size:.85rem;color:var(--text-muted);line-height:1.55}
+
+/* SERVICES */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1rem}
+.service-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.5rem;transition:all .3s}
+.service-card:hover{border-color:rgba(34,211,238,.3);transform:translateY(-3px)}
+.service-icon{font-size:1.75rem;margin-bottom:1rem}
+.service-card h3{font-family:'DM Sans',sans-serif;font-size:.95rem;font-weight:700;color:#fff;margin-bottom:.4rem}
+.service-card p{font-size:.82rem;color:var(--text-muted);line-height:1.55}
+
+/* GRILL */
+.grill-bg{background:linear-gradient(135deg,rgba(13,59,110,.2),rgba(10,22,40,1))}
+.grill-layout{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+.grill-img{border-radius:20px;overflow:hidden;position:relative}
+.grill-img img{width:100%;height:480px;object-fit:cover;display:block}
+.grill-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,22,40,.8),transparent)}
+.menu-card{background:var(--surface2);border:1px solid var(--border);border-radius:20px;padding:2rem;position:relative;overflow:hidden}
+.menu-title{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:900;color:var(--gold);margin-bottom:.35rem}
+.menu-subtitle{font-size:.85rem;color:var(--text-muted);margin-bottom:1.5rem}
+.menu-section{margin-bottom:1.5rem}
+.menu-section h4{font-size:.75rem;font-weight:700;color:var(--aqua);letter-spacing:2px;text-transform:uppercase;margin-bottom:.75rem}
+.menu-item{display:flex;justify-content:space-between;align-items:baseline;padding:.5rem 0;border-bottom:1px solid var(--border);gap:.5rem}
+.menu-item:last-child{border-bottom:none}
+.menu-item-name{font-size:.9rem;color:var(--text);font-weight:500}
+.menu-item-desc{font-size:.78rem;color:var(--text-muted)}
+.menu-item-price{font-size:.9rem;color:var(--gold);font-weight:700;flex-shrink:0;white-space:nowrap}
+.grill-address{margin-top:1.5rem;padding:1rem;background:rgba(212,160,23,.08);border:1px solid rgba(212,160,23,.2);border-radius:12px;font-size:.85rem;color:var(--text-muted)}
+.grill-address strong{color:var(--gold)}
+
+/* GALLERY */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto;gap:1rem;margin-top:1rem}
+.gal-item{border-radius:16px;overflow:hidden;position:relative;cursor:pointer}
+.gal-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.gal-item:hover img{transform:scale(1.04)}
+.gal-item:nth-child(1){grid-row:span 2;height:420px}
+.gal-item:nth-child(2),.gal-item:nth-child(3){height:200px}
+.gal-item:nth-child(4),.gal-item:nth-child(5){height:200px}
+.gal-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,22,40,.6),transparent);opacity:0;transition:opacity .3s}
+.gal-item:hover .gal-overlay{opacity:1}
+
+/* TESTIMONIALS */
+.testi-bg{background:rgba(13,59,110,.08)}
+.testi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:1rem}
+.testi-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:2rem;transition:all .3s;position:relative}
+.testi-card:hover{border-color:rgba(212,160,23,.3);transform:translateY(-3px)}
+.testi-stars{color:var(--gold);font-size:1rem;letter-spacing:2px;margin-bottom:1rem}
+.testi-text{font-size:.95rem;color:var(--text-muted);line-height:1.7;margin-bottom:1.5rem;font-style:italic}
+.testi-author{display:flex;align-items:center;gap.75rem;gap:.75rem}
+.testi-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--cyan));display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:.9rem;flex-shrink:0}
+.testi-name{font-weight:700;color:#fff;font-size:.9rem}
+.testi-role{font-size:.78rem;color:var(--text-muted)}
+.testi-quote{position:absolute;top:1.5rem;right:1.75rem;font-size:3rem;color:rgba(212,160,23,.15);font-family:'Playfair Display',serif;line-height:1}
+
+/* FAQ */
+.faq-list{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:.75rem}
+.faq-item{background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.faq-q{padding:1.25rem 1.5rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:600;color:#fff;font-size:.95rem;transition:background .2s}
+.faq-q:hover{background:var(--surface2)}
+.faq-icon{color:var(--gold);font-size:1.2rem;flex-shrink:0;transition:transform .3s;line-height:1}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .4s}
+.faq-a-inner{padding:0 1.5rem 1.25rem;color:var(--text-muted);font-size:.9rem;line-height:1.7}
+.faq-item.open .faq-a{max-height:500px}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+
+/* CONTACT */
+.contact-bg{background:linear-gradient(135deg,rgba(14,116,144,.12),rgba(10,22,40,1))}
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.contact-info h3{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:#fff;margin-bottom:1rem;line-height:1.2}
+.contact-info p{color:var(--text-muted);font-size:.95rem;line-height:1.65;margin-bottom:2rem}
+.contact-items{display:flex;flex-direction:column;gap:1rem}
+.contact-item{display:flex;align-items:center;gap:1rem}
+.contact-icon{width:44px;height:44px;border-radius:12px;background:rgba(14,116,144,.2);border:1px solid rgba(14,116,144,.3);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.contact-item-text p{font-size:.78rem;color:var(--text-muted);margin-bottom:.1rem}
+.contact-item-text a,.contact-item-text span{color:#fff;font-weight:600;text-decoration:none;font-size:.95rem}
+.contact-item-text a:hover{color:var(--gold)}
+.contact-form{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:2rem}
+.form-row{margin-bottom:1.25rem}
+.form-row label{display:block;font-size:.8rem;font-weight:600;color:var(--text-muted);margin-bottom:.45rem;letter-spacing:.5px;text-transform:uppercase}
+.form-row input,.form-row textarea,.form-row select{width:100%;background:rgba(255,255,255,.06);border:1px solid var(--border);border-radius:10px;padding:.8rem 1rem;color:#fff;font-family:'DM Sans',sans-serif;font-size:.9rem;transition:border .2s;outline:none}
+.form-row input:focus,.form-row textarea:focus,.form-row select:focus{border-color:var(--teal)}
+.form-row textarea{resize:vertical;min-height:100px}
+.form-row select option{background:var(--deep)}
+.form-btn{width:100%;padding:1rem;border:none;border-radius:14px;background:linear-gradient(135deg,var(--teal),var(--cyan));color:#fff;font-weight:700;font-size:.95rem;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .25s;display:flex;align-items:center;justify-content:center;gap:.5rem}
+.form-btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(6,182,212,.3)}
+
+/* FOOTER */
+footer{background:#060E1A;border-top:1px solid var(--border);padding:3rem 2rem 1.5rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;max-width:1100px;margin:0 auto}
+.footer-brand .logo-text{font-size:1.25rem;margin-bottom:.35rem}
+.footer-brand p{font-size:.85rem;color:var(--text-muted);line-height:1.6;margin-top:.75rem;max-width:280px}
+.footer-col h5{font-size:.78rem;font-weight:700;color:var(--gold);letter-spacing:2px;text-transform:uppercase;margin-bottom:1rem}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+.footer-col ul li a{color:var(--text-muted);text-decoration:none;font-size:.88rem;transition:color .2s}
+.footer-col ul li a:hover{color:var(--gold)}
+.socials{display:flex;gap:.75rem;margin-top:1rem}
+.social-link{width:38px;height:38px;border-radius:10px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:.95rem;transition:all .2s;color:var(--text-muted)}
+.social-link:hover{border-color:var(--gold);color:var(--gold);background:rgba(212,160,23,.1)}
+.footer-bottom{max-width:1100px;margin:2.5rem auto 0;padding-top:1.5rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem;font-size:.8rem;color:var(--text-muted)}
+
+/* WHATSAPP */
+.wa-float{position:fixed;bottom:1.75rem;right:1.75rem;z-index:999;display:flex;flex-direction:column;align-items:flex-end;gap:.6rem}
+.wa-btn{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#25D366,#128C7E);display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,.45);transition:all .25s;animation:pulse 2s infinite}
+.wa-btn:hover{transform:scale(1.1);box-shadow:0 8px 28px rgba(37,211,102,.55)}
+.wa-btn svg{width:32px;height:32px;fill:#fff}
+.wa-tooltip{background:var(--deep);border:1px solid var(--border);color:#fff;padding:.4rem .9rem;border-radius:8px;font-size:.8rem;font-weight:600;white-space:nowrap}
+@keyframes pulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.45)}50%{box-shadow:0 4px 30px rgba(37,211,102,.7),0 0 0 8px rgba(37,211,102,.12)}}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  .packs-grid,.steps-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .about-grid,.grill-layout,.contact-layout{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .gal-item:nth-child(1){grid-row:span 1;height:240px}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .testi-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  nav{padding:1rem}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .mobile-menu{display:flex;flex-direction:column;gap:.75rem;background:rgba(10,22,40,.97);padding:1.5rem;position:fixed;top:0;left:0;right:0;bottom:0;z-index:200;justify-content:center;align-items:center;transform:translateX(100%);transition:transform .3s}
+  .mobile-menu.open{transform:translateX(0)}
+  .mobile-menu a{color:#fff;text-decoration:none;font-size:1.3rem;font-weight:600;padding:.75rem;transition:color .2s}
+  .mobile-menu a:hover{color:var(--gold)}
+  .mobile-close{position:absolute;top:1.25rem;right:1.25rem;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+  .packs-grid,.steps-grid,.services-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .step-arrow{display:none!important}
+  .gallery-grid{grid-template-columns:1fr}
+  .gal-item{height:220px!important;grid-row:unset!important}
+  .trust-bar{gap:1rem}
+  section{padding:3.5rem 1.25rem}
+  .testi-grid{grid-template-columns:1fr}
+}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <div class="logo-icon"></div>
+    <div>
+      <div class="logo-text">Golden House Fish</div>
+      <div class="logo-sub">SARL</div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#packs" data-fr="Nos Packs" data-en="Our Packs">Nos Packs</a></li>
+    <li><a href="#services" data-fr="Services" data-en="Services">Services</a></li>
+    <li><a href="#grill" data-fr="Grill & Chill" data-en="Grill & Chill">Grill & Chill</a></li>
+    <li><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="lang-btn" onclick="toggleLang()" id="langToggle">EN</button>
+    <a href="https://wa.me/237659229674" target="_blank" class="nav-cta" data-fr="WhatsApp" data-en="WhatsApp">WhatsApp</a>
+    <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">✕</button>
+  <a href="#packs" onclick="toggleMenu()" data-fr="Nos Packs" data-en="Our Packs">Nos Packs</a>
+  <a href="#services" onclick="toggleMenu()" data-fr="Services" data-en="Services">Services</a>
+  <a href="#grill" onclick="toggleMenu()" data-fr="Grill & Chill" data-en="Grill & Chill">Grill & Chill</a>
+  <a href="#about" onclick="toggleMenu()" data-fr="À Propos" data-en="About Us">À Propos</a>
+  <a href="#contact" onclick="toggleMenu()" data-fr="Contact" data-en="Contact">Contact</a>
+  <a href="https://wa.me/237659229674" target="_blank" style="color:var(--gold)!important">📲 +237 659 229 674</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge" data-fr="🇨🇲 &nbsp;Pisciculture Premium · Cameroun" data-en="🇨🇲 &nbsp;Premium Fish Farming · Cameroon">🇨🇲 &nbsp;Pisciculture Premium · Cameroun</div>
+    <h1>
+      <span data-fr="Lancez votre ferme piscicole" data-en="Launch your fish farm">Lancez votre ferme piscicole</span><br>
+      <span data-fr="et transformez l'eau en <span style='color:var(--gold)'>or</span>" data-en="and turn water into <span style='color:var(--gold)'>gold</span>">et transformez l'eau en <span style="background:linear-gradient(90deg,var(--gold),var(--aqua));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">or</span></span>
+    </h1>
+    <p class="hero-sub" data-fr="Grâce à nos packs complets clés en main – Silure de qualité premium au Cameroun. Installation, suivi & accompagnement GRATUITS jusqu'à la commercialisation." data-en="With our complete turnkey packages – Premium catfish farming in Cameroon. FREE installation, monitoring & support until commercialization.">Grâce à nos packs complets clés en main – Silure de qualité premium au Cameroun. Installation, suivi &amp; accompagnement <strong style="color:var(--aqua)">GRATUITS</strong> jusqu'à la commercialisation.</p>
+    <div class="hero-btns">
+      <a href="#packs" class="btn-primary" data-fr="Découvrir les packs" data-en=" Dscover our packs">Découvrir les packs</a>
+      <a href="https://wa.me/237659229674?text=Bonjour%20Golden%20House%20Fish,%20je%20voudrais%20des%20informations%20sur%20vos%20packs%20piscicoles." target="_blank" class="btn-outline" data-fr="Commander sur WhatsApp" data-en="Order on WhatsApp">Commander sur WhatsApp</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">+150</div><div class="stat-label" data-fr="Fermes lancées" data-en="Farms launched">Fermes lancées</div></div>
+      <div class="stat"><div class="stat-num">3</div><div class="stat-label" data-fr="Packs clés en main" data-en="Turnkey packs">Packs clés en main</div></div>
+      <div class="stat"><div class="stat-num">100%</div><div class="stat-label" data-fr="Accompagnement gratuit" data-en="Free support">Accompagnement gratuit</div></div>
+      <div class="stat"><div class="stat-num">5★</div><div class="stat-label" data-fr="Satisfaction clients" data-en="Customer satisfaction">Satisfaction clients</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><div class="trust-icon">🏆</div><span data-fr="Leader pisciculture Cameroun" data-en="Cameroon fish farming leader">Leader pisciculture Cameroun</span></div>
+  <div class="trust-item"><div class="trust-icon">✅</div><span data-fr="Suivi gratuit garanti" data-en="Guaranteed free monitoring">Suivi gratuit garanti</span></div>
+  <div class="trust-item"><div class="trust-icon">🐟</div><span data-fr="Alevins de qualité certifiée" data-en="Certified quality fingerlings">Alevins de qualité certifiée</span></div>
+  <div class="trust-item"><div class="trust-icon">📦</div><span data-fr="Packs complets clés en main" data-en="Complete turnkey packs">Packs complets clés en main</span></div>
+  <div class="trust-item"><div class="trust-icon">📞</div><span data-fr="Support 7j/7" data-en="7/7 support">Support 7j/7</span></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80" alt="Bassins de pisciculture Golden House Fish Cameroun" loading="lazy"/>
+        <div class="about-img-badge">✦ &nbsp;Fondée au Cameroun</div>
+      </div>
+      <div>
+        <div class="section-badge" data-fr="Notre histoire" data-en="Our story">Notre histoire</div>
+        <h2 class="section-title" data-fr="À propos de <span>Golden House Fish</span>" data-en="About <span>Golden House Fish</span>">À propos de <span>Golden House Fish</span></h2>
+        <p style="color:var(--text-muted);font-size:.95rem;line-height:1.75;margin-bottom:1.5rem" data-fr="Golden House Fish SARL est une entreprise camerounaise pionnière spécialisée dans la pisciculture de silure (poisson-chat). Notre mission : démocratiser l'élevage de poissons et permettre à chaque Camerounais de lancer une activité rentable et durable, avec un accompagnement complet de A à Z." data-en="Golden House Fish SARL is a pioneering Cameroonian company specializing in catfish (silure) farming. Our mission: to democratize fish farming and enable every Cameroonian to launch a profitable and sustainable activity, with complete support from A to Z.">Golden House Fish SARL est une entreprise camerounaise pionnière spécialisée dans la pisciculture de silure (poisson-chat). Notre mission : démocratiser l'élevage de poissons et permettre à chaque Camerounais de lancer une activité rentable et durable, avec un accompagnement complet de A à Z.</p>
+        <div class="about-features">
+          <div class="about-feat"><div class="feat-icon">🎯</div><div class="feat-text"><h4 data-fr="Vision claire" data-en="Clear vision">Vision claire</h4><p data-fr="Devenir le leader de l'aquaculture en Afrique Centrale" data-en="Becoming the leader in aquaculture in Central Africa">Devenir le leader de l'aquaculture en Afrique Centrale</p></div></div>
+          <div class="about-feat"><div class="feat-icon">🤝</div><div class="feat-text"><h4 data-fr="Accompagnement total" data-en="Total support">Accompagnement total</h4><p data-fr="De l'achat du pack jusqu'à la vente de vos poissons, nous sommes là" data-en="From pack purchase to selling your fish, we are there">De l'achat du pack jusqu'à la vente de vos poissons, nous sommes là</p></div></div>
+          <div class="about-feat"><div class="feat-icon">💎</div><div class="feat-text"><h4 data-fr="Qualité premium" data-en="Premium quality">Qualité premium</h4><p data-fr="Alevins certifiés, aliments de haute qualité, bassins robustes" data-en="Certified fingerlings, high quality feed, robust tanks">Alevins certifiés, aliments de haute qualité, bassins robustes</p></div></div>
+          <div class="about-feat"><div class="feat-icon">📈</div><div class="feat-text"><h4 data-fr="Rentabilité prouvée" data-en="Proven profitability">Rentabilité prouvée</h4><p data-fr="+150 fermes déjà en activité avec un retour sur investissement en moins de 6 mois" data-en="+150 farms already in operation with return on investment in less than 6 months">+150 fermes déjà en activité avec un retour sur investissement en moins de 6 mois</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKS -->
+<section id="packs" class="packs-bg">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-badge" data-fr="Nos offres" data-en="Our offers">Nos offres</div>
+      <h2 class="section-title" data-fr="Choisissez votre <span>Pack Piscicole</span>" data-en="Choose your <span>Fish Farming Pack</span>">Choisissez votre <span>Pack Piscicole</span></h2>
+      <p class="section-sub" data-fr="Des packs clés en main pensés pour tout le monde – du débutant au professionnel. Chaque pack inclut l'installation et le suivi gratuit." data-en="Turnkey packages designed for everyone – from beginner to professional. Each pack includes free installation and monitoring.">Des packs clés en main pensés pour tout le monde – du débutant au professionnel. Chaque pack inclut l'installation et le suivi gratuit.</p>
+    </div>
+    <div class="packs-grid">
+      <!-- DÉCOUVERTE -->
+      <div class="pack-card">
+        <div class="pack-glow"></div>
+        <div class="pack-badge" data-fr="🌱 Idéal pour débuter" data-en="🌱 Perfect for beginners">🌱 Idéal pour débuter</div>
+        <div class="pack-name" data-fr="Pack Découverte" data-en="Discovery Pack">Pack Découverte</div>
+        <div class="pack-price">89 900 <span>FCFA</span></div>
+        <div class="pack-divider"></div>
+        <ul class="pack-items">
+          <li data-fr="1 fût aménagé ou customisé 220 L hors-sol" data-en="1 fitted or customized 220 L above-ground barrel">1 fût aménagé ou customisé 220 L hors-sol</li>
+          <li data-fr="100 alevins de silure de qualité premium" data-en="100 premium quality catfish fingerlings">100 alevins de silure de qualité premium</li>
+          <li data-fr="1 sac d'aliment premium démarrage" data-en="1 premium starter feed bag">1 sac d'aliment premium démarrage</li>
+          <li data-fr="Installation & suivi GRATUITS" data-en="FREE installation & monitoring">Installation &amp; suivi GRATUITS</li>
+        </ul>
+        <a href="https://wa.me/237659229674?text=Je%20veux%20commander%20le%20Pack%20Découverte%20à%2089900%20FCFA" target="_blank" class="pack-btn pack-btn-outline" data-fr="Commander ce pack →" data-en="Order this pack →">Commander ce pack →</a>
+      </div>
+      <!-- STANDARD (FEATURED) -->
+      <div class="pack-card featured">
+        <div class="pack-glow"></div>
+        <div class="pack-badge gold" data-fr="⭐ Le plus populaire" data-en="⭐ Most popular">⭐ Le plus populaire</div>
+        <div class="pack-name" data-fr="Pack Standard" data-en="Standard Pack">Pack Standard</div>
+        <div class="pack-price">154 900 <span>FCFA</span></div>
+        <div class="pack-divider"></div>
+        <ul class="pack-items">
+          <li data-fr="1 bac aménagé ou customisé 1 m³ hors-sol" data-en="1 fitted or customized 1 m³ above-ground tank">1 bac aménagé ou customisé 1 m³ hors-sol</li>
+          <li data-fr="300 alevins de silure de qualité premium" data-en="300 premium quality catfish fingerlings">300 alevins de silure de qualité premium</li>
+          <li data-fr="1 sac d'aliment premium démarrage" data-en="1 premium starter feed bag">1 sac d'aliment premium démarrage</li>
+          <li data-fr="Installation & suivi GRATUITS" data-en="FREE installation & monitoring">Installation &amp; suivi GRATUITS</li>
+          <li data-fr="Accompagnement jusqu'à la commercialisation" data-en="Support until commercialization">Accompagnement jusqu'à la commercialisation</li>
+        </ul>
+        <a href="https://wa.me/237659229674?text=Je%20veux%20commander%20le%20Pack%20Standard%20à%20154900%20FCFA" target="_blank" class="pack-btn pack-btn-primary" data-fr="Commander ce pack →" data-en="Order this pack →">Commander ce pack →</a>
+      </div>
+      <!-- PRO -->
+      <div class="pack-card">
+        <div class="pack-glow"></div>
+        <div class="pack-badge" style="background:rgba(94,234,212,.12);border-color:rgba(94,234,212,.3);color:var(--mint)" data-fr="🚀 Pour les professionnels" data-en="🚀 For professionals">🚀 Pour les professionnels</div>
+        <div class="pack-name" data-fr="Pack Pro" data-en="Pro Pack">Pack Pro</div>
+        <div class="pack-price">299 900 <span>FCFA</span></div>
+        <div class="pack-divider"></div>
+        <ul class="pack-items">
+          <li data-fr="2 bacs aménagés ou customisés 1 m³ hors-sol" data-en="2 fitted or customized 1 m³ above-ground tanks">2 bacs aménagés ou customisés 1 m³ hors-sol</li>
+          <li data-fr="600 alevins de silure de qualité premium" data-en="600 premium quality catfish fingerlings">600 alevins de silure de qualité premium</li>
+          <li data-fr="1 sac d'aliment premium démarrage" data-en="1 premium starter feed bag">1 sac d'aliment premium démarrage</li>
+          <li data-fr="Installation & suivi GRATUITS" data-en="FREE installation & monitoring">Installation &amp; suivi GRATUITS</li>
+          <li data-fr="Formation pratique incluse" data-en="Practical training included">Formation pratique incluse</li>
+          <li data-fr="Accompagnement complet jusqu'à la commercialisation" data-en="Full support until commercialization">Accompagnement complet jusqu'à la commercialisation</li>
+        </ul>
+        <a href="https://wa.me/237659229674?text=Je%20veux%20commander%20le%20Pack%20Pro%20à%20299900%20FCFA" target="_blank" class="pack-btn pack-btn-outline" data-fr="Commander ce pack →" data-en="Order this pack →">Commander ce pack →</a>
+      </div>
+    </div>
+    <div class="bonus-banner">
+      <div class="bonus-icon">🎁</div>
+      <div class="bonus-text">
+        <h4 data-fr="BONUS EXCLUSIF — Suivi & Accompagnement 100% GRATUIT" data-en="EXCLUSIVE BONUS — 100% FREE Monitoring & Support">BONUS EXCLUSIF — Suivi &amp; Accompagnement 100% GRATUIT</h4>
+        <p data-fr="Pour tout achat de pack, nous vous offrons l'installation, le suivi et l'accompagnement technique GRATUITS jusqu'à la maturité et la commercialisation de votre production. Transport et installation à la charge du client." data-en="For every pack purchase, we offer FREE installation, monitoring and technical support until the maturity and commercialization of your production. Transport and installation at the customer's expense.">Pour tout achat de pack, nous vous offrons l'installation, le suivi et l'accompagnement technique <strong>GRATUITS</strong> jusqu'à la maturité et la commercialisation de votre production. <em>Transport et installation à la charge du client.</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="how-bg">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-badge" data-fr="Processus simple" data-en="Simple process">Processus simple</div>
+      <h2 class="section-title" data-fr="Comment ça <span>marche ?</span>" data-en="How does it <span>work?</span>">Comment ça <span>marche ?</span></h2>
+      <p class="section-sub" data-fr="En seulement 4 étapes, vous êtes prêt à produire et vendre vos premiers silures." data-en="In just 4 steps, you are ready to produce and sell your first catfish.">En seulement 4 étapes, vous êtes prêt à produire et vendre vos premiers silures.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <span class="step-arrow">→</span>
+        <div class="step-num">1</div>
+        <h3 data-fr="Choisissez votre pack" data-en="Choose your pack">Choisissez votre pack</h3>
+        <p data-fr="Sélectionnez le pack adapté à votre budget et vos ambitions parmi nos 3 offres." data-en="Select the pack that suits your budget and ambitions from our 3 offers.">Sélectionnez le pack adapté à votre budget et vos ambitions parmi nos 3 offres.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-arrow">→</span>
+        <div class="step-num">2</div>
+        <h3 data-fr="Commandez & payez" data-en="Order & pay">Commandez & payez</h3>
+        <p data-fr="Contactez-nous via WhatsApp ou le formulaire. Paiement flexible disponible." data-en="Contact us via WhatsApp or the form. Flexible payment available.">Contactez-nous via WhatsApp ou le formulaire. Paiement flexible disponible.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-arrow">→</span>
+        <div class="step-num">3</div>
+        <h3 data-fr="Installation gratuite" data-en="Free installation">Installation gratuite</h3>
+        <p data-fr="Notre équipe installe votre bassin et vous remet les alevins et aliments." data-en="Our team installs your tank and hands over fingerlings and feed.">Notre équipe installe votre bassin et vous remet les alevins et aliments.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num" style="background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--deep)">4</div>
+        <h3 data-fr="Récoltez & vendez" data-en="Harvest & sell">Récoltez & vendez</h3>
+        <p data-fr="Avec notre suivi gratuit, vos poissons grandissent et vous les vendez avec notre appui." data-en="With our free monitoring, your fish grow and you sell them with our support.">Avec notre suivi gratuit, vos poissons grandissent et vous les vendez avec notre appui.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-badge" data-fr="Nos services" data-en="Our services">Nos services</div>
+      <h2 class="section-title" data-fr="Tout ce dont vous avez <span>besoin</span>" data-en="Everything you <span>need</span>">Tout ce dont vous avez <span>besoin</span></h2>
+      <p class="section-sub" data-fr="Golden House Fish vous offre un écosystème complet pour réussir votre projet piscicole." data-en="Golden House Fish offers you a complete ecosystem to succeed in your fish farming project.">Golden House Fish vous offre un écosystème complet pour réussir votre projet piscicole.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card"><div class="service-icon">🐟</div><h3 data-fr="Vente d'alevins premium" data-en="Premium fingerling sales">Vente d'alevins premium</h3><p data-fr="Alevins de silure certifiés, vigoureux et à croissance rapide, disponibles en toute quantité." data-en="Certified, vigorous, fast-growing catfish fingerlings available in any quantity.">Alevins de silure certifiés, vigoureux et à croissance rapide.</p></div>
+      <div class="service-card"><div class="service-icon">🥣</div><h3 data-fr="Aliments piscicoles premium" data-en="Premium fish feed">Aliments piscicoles premium</h3><p data-fr="Aliments de haute qualité adaptés à chaque stade de croissance de votre silure." data-en="High quality feed adapted to each growth stage of your catfish.">Aliments de haute qualité pour chaque stade de croissance.</p></div>
+      <div class="service-card"><div class="service-icon">🏗️</div><h3 data-fr="Matériel piscicole complet" data-en="Complete fish farming equipment">Matériel piscicole complet</h3><p data-fr="Bassins, fûts, pompes, filtres, aérateurs – tout le matériel pour votre ferme." data-en="Tanks, barrels, pumps, filters, aerators – all equipment for your farm.">Bassins, fûts, pompes, filtres – tout le matériel pour votre ferme.</p></div>
+      <div class="service-card"><div class="service-icon">📚</div><h3 data-fr="Formation pratique" data-en="Practical training">Formation pratique</h3><p data-fr="Formations terrain et théoriques pour maîtriser l'élevage du silure de A à Z." data-en="Field and theoretical training to master catfish farming from A to Z.">Formations terrain et théoriques pour maîtriser l'élevage.</p></div>
+      <div class="service-card"><div class="service-icon">💧</div><h3 data-fr="Aménagement d'étangs" data-en="Pond development">Aménagement d'étangs</h3><p data-fr="Conception et construction d'étangs piscicoles sur mesure selon votre terrain." data-en="Custom design and construction of fish ponds according to your terrain.">Conception et construction d'étangs sur mesure.</p></div>
+      <div class="service-card"><div class="service-icon">📦</div><h3 data-fr="Packs personnalisés" data-en="Custom packs">Packs personnalisés</h3><p data-fr="Vous avez des besoins spécifiques ? Nous concevons le pack idéal pour vous." data-en="Have specific needs? We design the ideal pack for you.">Besoin spécifique ? Nous créons le pack idéal pour vous.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GRILL & CHILL -->
+<section id="grill" class="grill-bg">
+  <div class="container">
+    <div class="grill-layout">
+      <div>
+        <div class="section-badge" data-fr="Restauration & Vente directe" data-en="Catering & Direct sales">Restauration & Vente directe</div>
+        <h2 class="section-title" data-fr="Grill & <span>Chill</span>" data-en="Grill & <span>Chill</span>">Grill & <span>Chill</span></h2>
+        <p style="color:var(--text-muted);font-size:.95rem;line-height:1.7;margin-bottom:2rem" data-fr="Votre poisson frais directement dans votre assiette. Silure grillé sur place ou à emporter, dans une ambiance conviviale et fraîche à Yaoundé." data-en="Your fresh fish directly on your plate. Grilled catfish on site or take away, in a friendly and cool atmosphere in Yaoundé.">Votre poisson frais directement dans votre assiette. Silure grillé sur place ou à emporter, dans une ambiance conviviale et fraîche à Yaoundé.</p>
+        <div class="menu-card">
+          <div class="menu-title">Menu</div>
+          <div class="menu-subtitle" data-fr="Grill & Chill by Golden House Fish" data-en="Grill & Chill by Golden House Fish">Grill & Chill by Golden House Fish</div>
+          <div class="menu-section">
+            <h4 data-fr="🐟 Silure grillé" data-en="🐟 Grilled catfish">🐟 Silure grillé</h4>
+            <div class="menu-item">
+              <div><div class="menu-item-name" data-fr="Silure entier 500-800 g" data-en="Whole catfish 500-800 g">Silure entier 500-800 g</div></div>
+              <div class="menu-item-price">4 000 – 6 000 FCFA</div>
+            </div>
+            <div class="menu-item">
+              <div><div class="menu-item-name" data-fr="Brochettes de silure" data-en="Catfish skewers">Brochettes de silure</div></div>
+              <div class="menu-item-price">3 000 – 3 500 FCFA</div>
+            </div>
+          </div>
+          <div class="menu-section">
+            <h4 data-fr="🍟 Accompagnements" data-en="🍟 Side dishes">🍟 Accompagnements</h4>
+            <div class="menu-item">
+              <div><div class="menu-item-name" data-fr="Frites de plantain" data-en="Plantain fries">Frites de plantain</div></div>
+              <div class="menu-item-price">500 – 1 000 FCFA</div>
+            </div>
+            <div class="menu-item">
+              <div><div class="menu-item-name" data-fr="Formules complètes" data-en="Complete meals">Formules complètes</div></div>
+              <div class="menu-item-price">Sur demande</div>
+            </div>
+          </div>
+          <div class="menu-section">
+            <h4 data-fr="🥤 Boissons" data-en="🥤 Drinks">🥤 Boissons</h4>
+            <div class="menu-item">
+              <div><div class="menu-item-name" data-fr="Jus de bissap (hibiscus)" data-en="Bissap juice (hibiscus)">Jus de bissap (hibiscus)</div></div>
+              <div class="menu-item-price">500 FCFA</div>
+            </div>
+          </div>
+          <div class="grill-address">
+            📍 <strong data-fr="Adresse :" data-en="Address:">Adresse :</strong>
+            <span data-fr="SHEL Madagascar – Montée Sacré Cœur de Mokolo (Car Wash), Yaoundé" data-en="SHEL Madagascar – Montée Sacré Cœur de Mokolo (Car Wash), Yaoundé"> SHEL Madagascar – Montée Sacré Cœur de Mokolo (Car Wash), Yaoundé</span>
+          </div>
+        </div>
+      </div>
+      <div class="grill-img">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700&q=80" alt="Silure grillé Grill and Chill Golden House Fish Yaoundé" loading="lazy"/>
+        <div class="grill-overlay"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-badge" data-fr="Nos réalisations" data-en="Our achievements">Nos réalisations</div>
+      <h2 class="section-title" data-fr="Galerie <span>Photo</span>" data-en="Photo <span>Gallery</span>">Galerie <span>Photo</span></h2>
+      <p class="section-sub" data-fr="Nos bassins, nos poissons, nos grillades – la réalité de l'excellence Golden House Fish." data-en="Our tanks, our fish, our grills – the reality of Golden House Fish excellence.">Nos bassins, nos poissons, nos grillades – la réalité de l'excellence Golden House Fish.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gal-item"><img src="/milo-weiler-yLArTj2kIMg-unsplash.jpg" alt="Bassins piscicoles circulaires hors-sol aquaculture Cameroun" loading="lazy"/><div class="gal-overlay"></div></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&q=80" alt="Ferme piscicole silure Cameroun" loading="lazy"/><div class="gal-overlay"></div></div>
+      <div class="gal-item"><img src="/laura-espana-aOQ4hX4KCyk-unsplash.jpg" alt="Alevins de silure poisson-chat élevage" loading="lazy"/><div class="gal-overlay"></div></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=80" alt="Poisson grillé silure Grill Chill" loading="lazy"/><div class="gal-overlay"></div></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1559825481-12a05cc00344?w=600&q=80" alt="Bassins aquaculture pisciculture professionnelle" loading="lazy"/><div class="gal-overlay"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="testi-bg">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-badge" data-fr="Avis clients" data-en="Customer reviews">Avis clients</div>
+      <h2 class="section-title" data-fr="Ce que disent nos <span>clients</span>" data-en="What our <span>clients</span> say">Ce que disent nos <span>clients</span></h2>
+      <p class="section-sub" data-fr="Plus de 150 fermes lancées au Cameroun. Voici quelques témoignages de nos clients satisfaits." data-en="More than 150 farms launched in Cameroon. Here are some testimonials from our satisfied customers.">Plus de 150 fermes lancées au Cameroun. Voici quelques témoignages de nos clients satisfaits.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text" data-fr="J'ai démarré avec le Pack Standard et en 6 mois, j'avais déjà récupéré mon investissement. Le suivi de l'équipe Golden House Fish est exceptionnel, ils répondent toujours présents quand on a besoin d'eux !" data-en="I started with the Standard Pack and in 6 months, I had already recovered my investment. The Golden House Fish team's monitoring is exceptional, they always show up when needed!">"J'ai démarré avec le Pack Standard et en 6 mois, j'avais déjà récupéré mon investissement. Le suivi de l'équipe Golden House Fish est exceptionnel, ils répondent toujours présents quand on a besoin d'eux !"</p>
+        <div class="testi-author"><div class="testi-avatar">JM</div><div><div class="testi-name">Jean-Marc Essomba</div><div class="testi-role" data-fr="Entrepreneur, Yaoundé" data-en="Entrepreneur, Yaoundé">Entrepreneur, Yaoundé</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text" data-fr="Le Pack Pro m'a permis de créer une vraie entreprise piscicole. La formation pratique fournie est de très haut niveau. Je recommande à 100% à tous ceux qui veulent se lancer dans la pisciculture." data-en="The Pro Pack allowed me to create a real fish farming business. The practical training provided is of very high quality. I 100% recommend to everyone who wants to get into fish farming.">"Le Pack Pro m'a permis de créer une vraie entreprise piscicole. La formation pratique fournie est de très haut niveau. Je recommande à 100% à tous ceux qui veulent se lancer dans la pisciculture."</p>
+        <div class="testi-author"><div class="testi-avatar" style="background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--deep)">BN</div><div><div class="testi-name">Brigitte Nganou</div><div class="testi-role" data-fr="Propriétaire de ferme, Douala" data-en="Farm owner, Douala">Propriétaire de ferme, Douala</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text" data-fr="J'étais sceptique au début, mais l'accompagnement gratuit jusqu'à la vente m'a convaincu. Les alevins sont de très bonne qualité et le taux de survie est impressionnant. Merci Golden House Fish !" data-en="I was skeptical at first, but the free support until sale convinced me. The fingerlings are of very good quality and the survival rate is impressive. Thank you Golden House Fish!">"J'étais sceptique au début, mais l'accompagnement gratuit jusqu'à la vente m'a convaincu. Les alevins sont de très bonne qualité et le taux de survie est impressionnant. Merci Golden House Fish !"</p>
+        <div class="testi-author"><div class="testi-avatar" style="background:linear-gradient(135deg,var(--mint),var(--teal))">PK</div><div><div class="testi-name">Paul Kameni</div><div class="testi-role" data-fr="Retraité reconverti, Bafoussam" data-en="Retired entrepreneur, Bafoussam">Retraité reconverti, Bafoussam</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text" data-fr="Le Grill & Chill, c'est une expérience unique ! Le silure grillé est absolument délicieux. Et pour la pisciculture, j'ai commencé avec le Pack Découverte il y a 3 mois et je suis déjà très satisfaite de mes progrès." data-en="Grill & Chill is a unique experience! The grilled catfish is absolutely delicious. And for fish farming, I started with the Discovery Pack 3 months ago and I am already very satisfied with my progress.">"Le Grill & Chill, c'est une expérience unique ! Le silure grillé est absolument délicieux. Et pour la pisciculture, j'ai commencé avec le Pack Découverte et je suis déjà très satisfaite de mes progrès."</p>
+        <div class="testi-author"><div class="testi-avatar" style="background:linear-gradient(135deg,#E879F9,#A855F7)">AM</div><div><div class="testi-name">Aline Mbarga</div><div class="testi-role" data-fr="Restauratrice & Piscicultrice, Yaoundé" data-en="Restaurant owner & Fish farmer, Yaoundé">Restauratrice & Piscicultrice, Yaoundé</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-badge" data-fr="Questions fréquentes" data-en="Frequently asked questions">Questions fréquentes</div>
+      <h2 class="section-title" data-fr="Vos <span>questions</span>, nos réponses" data-en="Your <span>questions</span>, our answers">Vos <span>questions</span>, nos réponses</h2>
+      <p class="section-sub" data-fr="Tout ce que vous devez savoir avant de vous lancer dans la pisciculture de silure." data-en="Everything you need to know before getting into catfish farming.">Tout ce que vous devez savoir avant de vous lancer dans la pisciculture de silure.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span data-fr="Faut-il une expérience préalable en pisciculture ?" data-en="Is prior fish farming experience required?">Faut-il une expérience préalable en pisciculture ?</span><span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner" data-fr="Non, aucune expérience n'est requise. Nos packs incluent une formation pratique et un accompagnement continu de notre équipe d'experts. Vous apprendrez tout sur le terrain avec nous." data-en="No, no experience is required. Our packs include practical training and ongoing support from our team of experts. You will learn everything in the field with us.">Non, aucune expérience n'est requise. Nos packs incluent une formation pratique et un accompagnement continu de notre équipe d'experts. Vous apprendrez tout sur le terrain avec nous.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span data-fr="Quel est le retour sur investissement attendu ?" data-en="What is the expected return on investment?">Quel est le retour sur investissement attendu ?</span><span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner" data-fr="En moyenne, nos clients récupèrent leur investissement en 4 à 6 mois selon le pack choisi et leur niveau d'implication. Le silure est un poisson à croissance rapide, très apprécié sur le marché camerounais." data-en="On average, our clients recover their investment in 4 to 6 months depending on the pack chosen and their level of involvement. Catfish is a fast-growing fish, very popular in the Cameroonian market.">En moyenne, nos clients récupèrent leur investissement en 4 à 6 mois selon le pack choisi et leur niveau d'implication. Le silure est un poisson à croissance rapide, très apprécié sur le marché camerounais.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span data-fr="De combien d'espace ai-je besoin pour démarrer ?" data-en="How much space do I need to start?">De combien d'espace ai-je besoin pour démarrer ?</span><span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner" data-fr="Avec le Pack Découverte (fût 220L), une surface de 1 à 2 m² suffit. Pour le Pack Standard ou Pro (bac 1m³), prévoyez 3 à 5 m² par bassin. Les bassins hors-sol s'adaptent à tous les espaces : cour, terrasse, hangar…" data-en="With the Discovery Pack (220L barrel), a surface of 1 to 2 m² is sufficient. For the Standard or Pro Pack (1m³ tank), plan 3 to 5 m² per tank. Above-ground tanks adapt to all spaces: courtyard, terrace, shed…">Avec le Pack Découverte (fût 220L), une surface de 1 à 2 m² suffit. Pour le Pack Standard ou Pro (bac 1m³), prévoyez 3 à 5 m² par bassin. Les bassins hors-sol s'adaptent à tous les espaces.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span data-fr="Livrez-vous dans toutes les villes du Cameroun ?" data-en="Do you deliver to all cities in Cameroon?">Livrez-vous dans toutes les villes du Cameroun ?</span><span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner" data-fr="Oui, nous livrons dans tout le Cameroun (Yaoundé, Douala, Bafoussam, Bamenda, Garoua, etc.). Les frais de transport sont à la charge du client. Contactez-nous pour un devis personnalisé selon votre localisation." data-en="Yes, we deliver throughout Cameroon (Yaoundé, Douala, Bafoussam, Bamenda, Garoua, etc.). Transport costs are at the customer's expense. Contact us for a personalized quote based on your location.">Oui, nous livrons dans tout le Cameroun (Yaoundé, Douala, Bafoussam, Bamenda, Garoua, etc.). Les frais de transport sont à la charge du client.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span data-fr="L'accompagnement gratuit, ça dure combien de temps ?" data-en="How long does the free support last?">L'accompagnement gratuit, ça dure combien de temps ?</span><span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner" data-fr="Notre accompagnement gratuit couvre toute la durée d'élevage, de l'installation jusqu'à la vente de vos premiers poissons. En moyenne, cela représente 6 à 8 mois de suivi continu par nos experts." data-en="Our free support covers the entire farming period, from installation to the sale of your first fish. On average, this represents 6 to 8 months of continuous monitoring by our experts.">Notre accompagnement gratuit couvre toute la durée d'élevage, de l'installation jusqu'à la vente de vos premiers poissons. En moyenne, cela représente 6 à 8 mois de suivi continu.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span data-fr="Puis-je personnaliser mon pack ?" data-en="Can I customize my pack?">Puis-je personnaliser mon pack ?</span><span class="faq-icon">+</span></div>
+        <div class="faq-a"><div class="faq-a-inner" data-fr="Absolument ! Nous proposons des packs personnalisés selon vos besoins et budget. Contactez-nous via WhatsApp et notre équipe vous concoctera une offre sur mesure." data-en="Absolutely! We offer customized packs according to your needs and budget. Contact us via WhatsApp and our team will craft a tailor-made offer for you.">Absolument ! Nous proposons des packs personnalisés selon vos besoins et budget. Contactez-nous via WhatsApp pour une offre sur mesure.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-bg">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:3rem">
+      <div class="section-badge" data-fr="Contactez-nous" data-en="Contact us">Contactez-nous</div>
+      <h2 class="section-title" data-fr="Prêt à <span>vous lancer ?</span>" data-en="Ready to <span>get started?</span>">Prêt à <span>vous lancer ?</span></h2>
+      <p class="section-sub" data-fr="Notre équipe est disponible 7j/7 pour répondre à toutes vos questions et vous aider à choisir le pack idéal." data-en="Our team is available 7/7 to answer all your questions and help you choose the ideal pack.">Notre équipe est disponible 7j/7 pour répondre à toutes vos questions et vous aider à choisir le pack idéal.</p>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-info">
+        <h3 data-fr="Parlons de votre projet piscicole" data-en="Let's talk about your fish farming project">Parlons de votre projet piscicole</h3>
+        <p data-fr="Que vous soyez débutant ou entrepreneur confirmé, nous avons la solution adaptée à votre situation. Contactez-nous dès maintenant." data-en="Whether you are a beginner or an established entrepreneur, we have the solution tailored to your situation. Contact us now.">Que vous soyez débutant ou entrepreneur confirmé, nous avons la solution adaptée à votre situation. Contactez-nous dès maintenant.</p>
+        <div class="contact-items">
+          <div class="contact-item"><div class="contact-icon">📱</div><div class="contact-item-text"><p data-fr="WhatsApp & Téléphone" data-en="WhatsApp & Phone">WhatsApp & Téléphone</p><a href="tel:+237659229674">+237 659 229 674</a></div></div>
+          <div class="contact-item"><div class="contact-icon">📞</div><div class="contact-item-text"><p data-fr="Téléphone 2" data-en="Phone 2">Téléphone 2</p><a href="tel:+237695832306">+237 695 832 306</a></div></div>
+          <div class="contact-item"><div class="contact-icon">📍</div><div class="contact-item-text"><p data-fr="Adresse Grill & Chill" data-en="Grill & Chill Address">Adresse Grill & Chill</p><span data-fr="SHEL Madagascar – Montée Sacré Cœur de Mokolo, Yaoundé" data-en="SHEL Madagascar – Montée Sacré Cœur de Mokolo, Yaoundé">SHEL Madagascar – Montée Sacré Cœur de Mokolo, Yaoundé</span></div></div>
+          <div class="contact-item"><div class="contact-icon">📸</div><div class="contact-item-text"><p>Instagram / Facebook</p><a href="https://instagram.com/goldenhousefishhouse" target="_blank">@goldenhousefishhouse</a></div></div>
+        </div>
+        <div style="margin-top:2rem">
+          <a href="https://wa.me/237659229674?text=Bonjour%20Golden%20House%20Fish,%20je%20souhaite%20avoir%20plus%20d%27informations." target="_blank" class="btn-primary" style="display:inline-flex">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.554 4.122 1.528 5.852L0 24l6.335-1.508A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.809 9.809 0 01-5.001-1.37l-.36-.214-3.728.976.999-3.642-.235-.374A9.816 9.816 0 012.182 12C2.182 6.575 6.575 2.182 12 2.182S21.818 6.575 21.818 12 17.425 21.818 12 21.818z"/></svg>
+            <span data-fr="Commander sur WhatsApp" data-en="Order on WhatsApp">Commander sur WhatsApp</span>
+          </a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <div style="margin-bottom:1.5rem"><div style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:900;color:#fff;margin-bottom:.25rem" data-fr="Envoyez-nous un message" data-en="Send us a message">Envoyez-nous un message</div><div style="font-size:.82rem;color:var(--text-muted)" data-fr="Nous vous répondons sous 24h" data-en="We respond within 24 hours">Nous vous répondons sous 24h</div></div>
+        <div class="form-row"><label data-fr="Votre nom" data-en="Your name">Votre nom</label><input type="text" placeholder="Jean Dupont"/></div>
+        <div class="form-row"><label data-fr="Téléphone / WhatsApp" data-en="Phone / WhatsApp">Téléphone / WhatsApp</label><input type="tel" placeholder="+237 6XX XXX XXX"/></div>
+        <div class="form-row"><label data-fr="Pack qui vous intéresse" data-en="Pack you're interested in">Pack qui vous intéresse</label>
+          <select>
+            <option data-fr="Choisissez un pack..." data-en="Choose a pack...">Choisissez un pack...</option>
+            <option data-fr="Pack Découverte – 89 900 FCFA" data-en="Discovery Pack – 89,900 FCFA">Pack Découverte – 89 900 FCFA</option>
+            <option data-fr="Pack Standard – 154 900 FCFA" data-en="Standard Pack – 154,900 FCFA">Pack Standard – 154 900 FCFA</option>
+            <option data-fr="Pack Pro – 299 900 FCFA" data-en="Pro Pack – 299,900 FCFA">Pack Pro – 299 900 FCFA</option>
+            <option data-fr="Pack personnalisé" data-en="Custom pack">Pack personnalisé</option>
+            <option data-fr="Autre demande" data-en="Other request">Autre demande</option>
+          </select>
+        </div>
+        <div class="form-row"><label data-fr="Votre message" data-en="Your message">Votre message</label><textarea placeholder="Décrivez votre projet ou posez vos questions..."></textarea></div>
+        <button class="form-btn" onclick="submitForm()">
+          <span data-fr="Envoyer via WhatsApp" data-en="Send via WhatsApp">Envoyer via WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo" style="margin-bottom:.5rem"><div class="logo-icon"></div><div><div class="logo-text">Golden House Fish</div><div class="logo-sub">SARL</div></div></div>
+      <p data-fr="Leader camerounais de la pisciculture de silure. Packs clés en main, formation, suivi et commercialisation. Nous transformons votre eau en or !" data-en="Cameroonian leader in catfish farming. Turnkey packages, training, monitoring and commercialization. We turn your water into gold!">Leader camerounais de la pisciculture de silure. Packs clés en main, formation, suivi et commercialisation. Nous transformons votre eau en or !</p>
+      <div class="socials">
+        <a href="https://instagram.com/goldenhousefishhouse" target="_blank" class="social-link" title="Instagram"></a>
+        <a href="https://facebook.com/goldenhousefishhouse" target="_blank" class="social-link" title="Facebook"></a>
+        <a href="https://wa.me/237659229674" target="_blank" class="social-link" title="App"></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5 data-fr="Nos packs" data-en="Our packs">Nos packs</h5>
+      <ul>
+        <li><a href="#packs" data-fr="Pack Découverte" data-en="Discovery Pack">Pack Découverte</a></li>
+        <li><a href="#packs" data-fr="Pack Standard" data-en="Standard Pack">Pack Standard</a></li>
+        <li><a href="#packs" data-fr="Pack Pro" data-en="Pro Pack">Pack Pro</a></li>
+        <li><a href="#contact" data-fr="Pack Personnalisé" data-en="Custom Pack">Pack Personnalisé</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5 data-fr="Services" data-en="Services">Services</h5>
+      <ul>
+        <li><a href="#services" data-fr="Vente d'alevins" data-en="Fingerling sales">Vente d'alevins</a></li>
+        <li><a href="#services" data-fr="Formation pratique" data-en="Practical training">Formation pratique</a></li>
+        <li><a href="#grill" data-fr="Grill & Chill" data-en="Grill & Chill">Grill & Chill</a></li>
+        <li><a href="#services" data-fr="Aménagement étangs" data-en="Pond development">Aménagement étangs</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5 data-fr="Contact" data-en="Contact">Contact</h5>
+      <ul>
+        <li><a href="tel:+237659229674">+237 659 229 674</a></li>
+        <li><a href="tel:+237695832306">+237 695 832 306</a></li>
+        <li><a href="https://wa.me/237659229674" target="_blank" data-fr="WhatsApp" data-en="WhatsApp">WhatsApp</a></li>
+        <li><a href="https://instagram.com/goldenhousefishhouse" target="_blank">@goldenhousefishhouse</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-fr="© 2025 Golden House Fish SARL – Tous droits réservés" data-en="© 2025 Golden House Fish SARL – All rights reserved">© 2025 Golden House Fish SARL – Tous droits réservés</span>
+    <span data-fr="Pisciculture de silure | Cameroun 🇨🇲" data-en="Catfish farming | Cameroon 🇨🇲">Pisciculture de silure | Cameroun 🇨🇲</span>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="wa-float">
+  <div class="wa-tooltip" data-fr="Commander sur WhatsApp" data-en="Order on WhatsApp">Commander sur WhatsApp</div>
+  <a href="https://wa.me/237659229674?text=Bonjour%20Golden%20House%20Fish,%20je%20souhaite%20avoir%20plus%20d%27informations%20sur%20vos%20packs%20piscicoles." target="_blank" class="wa-btn" title="App Golden House Fish">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.554 4.122 1.528 5.852L0 24l6.335-1.508A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.809 9.809 0 01-5.001-1.37l-.36-.214-3.728.976.999-3.642-.235-.374A9.816 9.816 0 012.182 12C2.182 6.575 6.575 2.182 12 2.182S21.818 6.575 21.818 12 17.425 21.818 12 21.818z"/></svg>
+  </a>
+</div>
+
+<script>
+// --- LANGUAGE ---
+let lang = 'fr';
+function toggleLang(){
+  lang = lang==='fr'?'en':'fr';
+  document.getElementById('langToggle').textContent = lang==='fr'?'🌐 EN':'🌐 FR';
+  document.documentElement.lang = lang;
+  applyLang();
+}
+function applyLang(){
+  document.querySelectorAll('[data-fr]').forEach(el=>{
+    const txt = el.getAttribute('data-'+lang);
+    if(txt) el.innerHTML = txt;
+  });
+}
+
+// --- FAQ ---
+function toggleFaq(el){
+  const item = el.parentElement;
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!wasOpen) item.classList.add('open');
+}
+
+// --- MOBILE MENU ---
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+// --- FORM ---
+function submitForm(){
+  const name = document.querySelector('.contact-form input[type=text]').value||'';
+  const tel = document.querySelector('.contact-form input[type=tel]').value||'';
+  const sel = document.querySelector('.contact-form select').value||'';
+  const msg = document.querySelector('.contact-form textarea').value||'';
+  const text = encodeURIComponent(`Bonjour Golden House Fish !\nNom: ${name}\nTel: ${tel}\nPack: ${sel}\nMessage: ${msg}`);
+  window.open(`https://wa.me/237659229674?text=${text}`,'_blank');
+}
+
+// --- BUBBLES PARTICLES ---
+function createBubbles(){
+  const container = document.getElementById('particles');
+  for(let i=0;i<18;i++){
+    const b = document.createElement('div');
+    b.className='bubble';
+    const size = Math.random()*60+20;
+    b.style.cssText=`width:${size}px;height:${size}px;left:${Math.random()*100}%;animation-duration:${Math.random()*15+10}s;animation-delay:${Math.random()*10}s`;
+    container.appendChild(b);
+  }
+}
+createBubbles();
+
+// --- SCROLL ANIMATIONS ---
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.style.opacity='1';
+      e.target.style.transform='translateY(0)';
+    }
+  });
+},{threshold:0.08});
+document.querySelectorAll('.pack-card,.step-card,.service-card,.testi-card,.about-feat,.gal-item').forEach(el=>{
+  el.style.opacity='0';
+  el.style.transform='translateY(30px)';
+  el.style.transition='opacity .55s ease, transform .55s ease';
+  observer.observe(el);
+});
+
+// --- STICKY NAV shadow ---
+window.addEventListener('scroll',()=>{
+  const nav=document.getElementById('navbar');
+  nav.style.boxShadow = window.scrollY>40?'0 2px 30px rgba(0,0,0,.5)':'none';
+});
+</script>
+</body>
+</html>
